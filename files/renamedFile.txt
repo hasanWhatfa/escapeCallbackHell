@@ -1,0 +1,3 @@
+this data from 'firstFile.txt'
+Appended Text
+Appended Again
